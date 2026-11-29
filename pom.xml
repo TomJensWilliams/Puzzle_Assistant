@@ -10,7 +10,7 @@
     <groupId>io.github.tomjenswilliams</groupId>
     <artifactId>puzzle-assistant</artifactId>
     <properties>
-        <mavin.compiler.release>25</mavin.compiler.release>
+        <maven.compiler.release>25</maven.compiler.release>
     </properties>
     <dependencies>
         <dependency>
