@@ -24,6 +24,23 @@
             <version>25</version>
         </dependency>
     </dependencies>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-maven-plugin</artifactId>
+                <version>0.0.8</version>
+                <configuration>
+                    <mainClass>
+                        io.github.tomjenswilliams.puzzleassistant/io.github.tomjenswilliams.puzzleassistant.PuzzleAssistantApplication
+                    </mainClass>
+                    <options>
+                        <option>--enable-native-access=javafx.graphics</option>
+                    </options>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
     <version>0.1.0-SNAPSHOT</version>
 
     <name>Puzzle Assistant</name>
